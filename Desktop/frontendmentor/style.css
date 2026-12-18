@@ -55,7 +55,7 @@ body {
    justify-content: center;
    align-content: stretch;
 }
-@media (max-width:  6000px) {
+@media (max-width:  600px) {
     .services-grid {
         grid-template-columns: 1fr;
         .container {
@@ -66,13 +66,13 @@ body {
 }
 .nav-links {
     display: flex;
-    justify-content: flex-end;
-    gap: 19px;
+    justify-content: center;
+    gap: 12px;
     margin-bottom: 20px;
     list-style: none;
     text-decoration: none;
     align-items: center;
-    padding: 15px 30px;
+    padding: 10px;
 }
 .logo {
     justify-content: space-between;
